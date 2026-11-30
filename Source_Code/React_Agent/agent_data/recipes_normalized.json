@@ -22,7 +22,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 2708489,
-          "source": "matched:0.93"
+          "source": "matched:0.98"
         },
         {
           "name": "low-fat Greek yogurt",
@@ -113,7 +113,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": true,
@@ -141,7 +141,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 174256,
-          "source": "matched:0.93"
+          "source": "matched:0.97"
         },
         {
           "name": "low-fat paneer",
@@ -153,8 +153,8 @@
           "grams": 75.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 2705740,
-          "source": "matched:0.9"
+          "fdc_id": 2709631,
+          "source": "matched:0.95"
         },
         {
           "name": "coriander",
@@ -219,7 +219,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": true,
@@ -246,8 +246,8 @@
           "grams": 150.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 172475,
-          "source": "matched:0.93"
+          "fdc_id": 173788,
+          "source": "matched:0.94"
         },
         {
           "name": "whole wheat bread",
@@ -299,7 +299,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         },
         {
           "name": "cilantro",
@@ -339,8 +339,8 @@
           "grams": 50.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 168893,
-          "source": "matched:0.93"
+          "fdc_id": 168944,
+          "source": "matched:0.923"
         },
         {
           "name": "low-fat paneer",
@@ -352,8 +352,8 @@
           "grams": 100.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 2705740,
-          "source": "matched:0.9"
+          "fdc_id": 2709631,
+          "source": "matched:0.95"
         },
         {
           "name": "ajwain",
@@ -405,7 +405,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 173412,
-          "source": "matched:0.9"
+          "source": "matched:0.967"
         }
       ],
       "usable": true,
@@ -432,8 +432,8 @@
           "grams": 60.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 174301,
-          "source": "matched:0.9"
+          "fdc_id": 174276,
+          "source": "matched:0.967"
         },
         {
           "name": "green peas",
@@ -445,8 +445,8 @@
           "grams": 50.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 170419,
-          "source": "matched:0.93"
+          "fdc_id": 2709797,
+          "source": "matched:0.963"
         },
         {
           "name": "brown rice",
@@ -524,7 +524,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": true,
@@ -551,8 +551,8 @@
           "grams": 200.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 172475,
-          "source": "matched:0.93"
+          "fdc_id": 173788,
+          "source": "matched:0.94"
         },
         {
           "name": "quinoa",
@@ -578,7 +578,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 170427,
-          "source": "matched:0.93"
+          "source": "matched:0.872"
         },
         {
           "name": "onion",
@@ -643,7 +643,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": true,
@@ -670,8 +670,8 @@
           "grams": 60.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 174301,
-          "source": "matched:0.9"
+          "fdc_id": 174276,
+          "source": "matched:0.967"
         },
         {
           "name": "whole wheat flour",
@@ -683,8 +683,8 @@
           "grams": 50.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 168893,
-          "source": "matched:0.93"
+          "fdc_id": 168944,
+          "source": "matched:0.923"
         },
         {
           "name": "onion-tomato base gravy",
@@ -749,7 +749,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": true,
@@ -880,7 +880,7 @@
           "grams": 50.0,
           "status": "estimated",
           "reason": "no quantity given ('grated, for raita'); assumed 50 g",
-          "fdc_id": 169225,
+          "fdc_id": 2709784,
           "source": "matched:0.93"
         },
         {
@@ -894,7 +894,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": true,
@@ -921,8 +921,8 @@
           "grams": 150.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 2705740,
-          "source": "matched:0.9"
+          "fdc_id": 2709631,
+          "source": "matched:0.95"
         },
         {
           "name": "whole wheat flour",
@@ -934,8 +934,8 @@
           "grams": 50.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 168893,
-          "source": "matched:0.93"
+          "fdc_id": 168944,
+          "source": "matched:0.923"
         },
         {
           "name": "onion",
@@ -961,7 +961,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 170457,
-          "source": "matched:0.93"
+          "source": "matched:0.84"
         },
         {
           "name": "green chili",
@@ -1000,7 +1000,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 173412,
-          "source": "matched:0.9"
+          "source": "matched:0.967"
         }
       ],
       "usable": true,
@@ -1041,7 +1041,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 169957,
-          "source": "matched:0.93"
+          "source": "matched:0.913"
         },
         {
           "name": "cucumber",
@@ -1053,7 +1053,7 @@
           "grams": 100.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 169225,
+          "fdc_id": 2709784,
           "source": "matched:0.93"
         },
         {
@@ -1067,7 +1067,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 170457,
-          "source": "matched:0.93"
+          "source": "matched:0.84"
         },
         {
           "name": "chaat masala",
@@ -1106,7 +1106,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 171413,
-          "source": "matched:0.9"
+          "source": "matched:0.83"
         }
       ],
       "usable": true,
@@ -1132,7 +1132,7 @@
           "ingredient_id": "urad",
           "grams": 40.0,
           "status": "unresolved",
-          "reason": "best match 'Beans, Adzuki, Mature Seeds, Raw' scored 0.455 < 0.6; confirm in fdc_overrides.json",
+          "reason": "best match 'Yardlong Bean, Raw' scored 0.513 < 0.6; confirm in fdc_overrides.json",
           "fdc_id": null,
           "source": null
         },
@@ -1146,8 +1146,8 @@
           "grams": 10.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 175193,
-          "source": "matched:0.93"
+          "fdc_id": 169213,
+          "source": "matched:0.847"
         },
         {
           "name": "low-fat milk",
@@ -1172,8 +1172,8 @@
           "grams": 120.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 2705740,
-          "source": "matched:0.9"
+          "fdc_id": 2709631,
+          "source": "matched:0.95"
         },
         {
           "name": "ginger",
@@ -1225,12 +1225,12 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": false,
       "blockers": [
-        "whole black urad: best match 'Beans, Adzuki, Mature Seeds, Raw' scored 0.455 < 0.6; confirm in fdc_overrides.json"
+        "whole black urad: best match 'Yardlong Bean, Raw' scored 0.513 < 0.6; confirm in fdc_overrides.json"
       ]
     },
     {
@@ -1254,8 +1254,8 @@
           "grams": 40.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 174301,
-          "source": "matched:0.9"
+          "fdc_id": 174276,
+          "source": "matched:0.967"
         },
         {
           "name": "extra-firm tofu",
@@ -1267,8 +1267,8 @@
           "grams": 100.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 172475,
-          "source": "matched:0.93"
+          "fdc_id": 173788,
+          "source": "matched:0.94"
         },
         {
           "name": "broccoli and bell peppers",
@@ -1333,7 +1333,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172370,
-          "source": "matched:0.9"
+          "source": "matched:0.842"
         }
       ],
       "usable": true,
@@ -1361,7 +1361,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 173756,
-          "source": "matched:0.93"
+          "source": "matched:0.855"
         },
         {
           "name": "almonds",
@@ -1415,7 +1415,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 175223,
-          "source": "matched:0.9"
+          "source": "matched:0.867"
         },
         {
           "name": "chia seeds",
@@ -1455,8 +1455,8 @@
           "grams": 150.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 168411,
-          "source": "matched:0.9"
+          "fdc_id": 168410,
+          "source": "matched:0.867"
         },
         {
           "name": "sea salt",
@@ -1510,7 +1510,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 172441,
-          "source": "matched:0.9"
+          "source": "matched:0.84"
         }
       ],
       "usable": true,
@@ -1537,8 +1537,8 @@
           "grams": 600.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 2705740,
-          "source": "matched:0.9"
+          "fdc_id": 2709631,
+          "source": "matched:0.95"
         },
         {
           "name": "onion",
@@ -1564,7 +1564,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 170457,
-          "source": "matched:0.93"
+          "source": "matched:0.84"
         },
         {
           "name": "green chili",
@@ -1682,8 +1682,8 @@
           "grams": 400.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 2705740,
-          "source": "matched:0.9"
+          "fdc_id": 2709631,
+          "source": "matched:0.95"
         },
         {
           "name": "Greek yogurt",
@@ -1748,7 +1748,7 @@
           "status": "estimated",
           "reason": "no quantity given ('diced'); assumed 60 g",
           "fdc_id": 170427,
-          "source": "matched:0.93"
+          "source": "matched:0.872"
         },
         {
           "name": "onion",
@@ -1830,7 +1830,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 169957,
-          "source": "matched:0.93"
+          "source": "matched:0.913"
         },
         {
           "name": "cucumber",
@@ -1842,7 +1842,7 @@
           "grams": 200.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 169225,
+          "fdc_id": 2709784,
           "source": "matched:0.93"
         },
         {
@@ -1856,7 +1856,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 170457,
-          "source": "matched:0.93"
+          "source": "matched:0.84"
         },
         {
           "name": "red onion",
@@ -1962,7 +1962,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 174256,
-          "source": "matched:0.93"
+          "source": "matched:0.97"
         },
         {
           "name": "flour tortilla",
@@ -1988,7 +1988,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 170845,
-          "source": "matched:0.93"
+          "source": "matched:0.88"
         },
         {
           "name": "sweet corn kernels",
@@ -2030,7 +2030,7 @@
           "ingredient_id": "urad",
           "grams": 400.0,
           "status": "unresolved",
-          "reason": "best match 'Beans, Adzuki, Mature Seeds, Raw' scored 0.455 < 0.6; confirm in fdc_overrides.json",
+          "reason": "best match 'Yardlong Bean, Raw' scored 0.513 < 0.6; confirm in fdc_overrides.json",
           "fdc_id": null,
           "source": null
         },
@@ -2044,8 +2044,8 @@
           "grams": 100.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 175193,
-          "source": "matched:0.93"
+          "fdc_id": 169213,
+          "source": "matched:0.847"
         },
         {
           "name": "dry soya chunks",
@@ -2057,8 +2057,8 @@
           "grams": 200.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 174301,
-          "source": "matched:0.9"
+          "fdc_id": 174276,
+          "source": "matched:0.967"
         },
         {
           "name": "tomato puree",
@@ -2128,7 +2128,7 @@
       ],
       "usable": false,
       "blockers": [
-        "whole black urad: best match 'Beans, Adzuki, Mature Seeds, Raw' scored 0.455 < 0.6; confirm in fdc_overrides.json"
+        "whole black urad: best match 'Yardlong Bean, Raw' scored 0.513 < 0.6; confirm in fdc_overrides.json"
       ]
     },
     {
@@ -2153,7 +2153,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 174256,
-          "source": "matched:0.93"
+          "source": "matched:0.97"
         },
         {
           "name": "butter",
@@ -2260,8 +2260,8 @@
           "grams": 800.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 2705740,
-          "source": "matched:0.9"
+          "fdc_id": 2709631,
+          "source": "matched:0.95"
         },
         {
           "name": "onion",
@@ -2353,8 +2353,8 @@
           "grams": 800.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 172475,
-          "source": "matched:0.93"
+          "fdc_id": 173788,
+          "source": "matched:0.94"
         },
         {
           "name": "soy flour",
@@ -2367,7 +2367,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 174273,
-          "source": "matched:0.93"
+          "source": "matched:0.97"
         },
         {
           "name": "garam masala",
@@ -2537,7 +2537,7 @@
           "grams": 50.0,
           "status": "estimated",
           "reason": "no quantity given ('shredded raw'); assumed 50 g",
-          "fdc_id": 169225,
+          "fdc_id": 2709784,
           "source": "matched:0.93"
         },
         {
@@ -2582,8 +2582,8 @@
           "grams": 500.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 174301,
-          "source": "matched:0.9"
+          "fdc_id": 174276,
+          "source": "matched:0.967"
         },
         {
           "name": "firm tofu",
@@ -2595,8 +2595,8 @@
           "grams": 500.0,
           "status": "resolved",
           "reason": null,
-          "fdc_id": 172475,
-          "source": "matched:0.93"
+          "fdc_id": 173788,
+          "source": "matched:0.94"
         },
         {
           "name": "broccoli florets",
@@ -2622,7 +2622,7 @@
           "status": "resolved",
           "reason": null,
           "fdc_id": 170427,
-          "source": "matched:0.93"
+          "source": "matched:0.872"
         },
         {
           "name": "low-sodium soy sauce",
