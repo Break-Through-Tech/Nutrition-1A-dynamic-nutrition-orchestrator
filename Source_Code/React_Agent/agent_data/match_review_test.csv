@@ -1,0 +1,77 @@
+ingredient_id,query,rank,fdc_id,description,score,auto_accepted
+oats,oats,1,2708489,"Oats, Raw",0.98,True
+oats,oats,2,2346397,"Oats, Whole Grain, Steel Cut",0.95,False
+oats,oats,3,2346396,"Oats, Whole Grain, Rolled, Old Fashioned",0.947,False
+cooking_oil,oil vegetable soybean,1,172370,"Oil, Vegetable, Soybean, Refined",0.842,True
+cooking_oil,oil vegetable soybean,2,2710191,Soybean Oil,0.7,False
+cooking_oil,oil vegetable soybean,3,2710180,"Vegetable Oil, Nfs",0.667,False
+moong_dal,mung beans,1,174256,"Mung Beans, Mature Seeds, Raw",0.97,True
+moong_dal,mung beans,2,2707389,"Mung Beans, Cooked",0.967,False
+moong_dal,mung beans,3,169957,"Mung Beans, Mature Seeds, Sprouted, Raw",0.963,False
+paneer_low_fat,paneer,1,2709631,Palak Paneer,0.95,True
+tofu,tofu firm,1,173788,House Foods Premium Firm Tofu,0.94,True
+tofu,tofu firm,2,172475,"Tofu, Raw, Firm, Prepared With Calcium Sulfate",0.563,False
+tofu,tofu firm,3,174290,"Tofu, Extra Firm, Prepared With Nigari",0.54,False
+whole_wheat_flour,whole wheat flour,1,168944,"Wheat Flour, Whole-Grain, Soft Wheat",0.923,True
+whole_wheat_flour,whole wheat flour,2,168893,"Wheat Flour, Whole-Grain (Includes Foods For Usda'S Food Distribution Program)",0.893,False
+whole_wheat_flour,whole wheat flour,3,790085,"Flour, Whole Wheat, Unenriched",0.872,False
+ghee,butter oil,1,173412,"Butter Oil, Anhydrous",0.967,True
+ghee,butter oil,2,171421,"Oil, Cocoa Butter",0.867,False
+ghee,butter oil,3,172335,"Oil, Nutmeg Butter",0.867,False
+soya_chunks,soy protein,1,174276,Soy Protein Isolate,0.967,True
+soya_chunks,soy protein,2,174302,"Soy Protein Isolate, Potassium Type",0.94,False
+soya_chunks,soy protein,3,174301,"Soy Protein Concentrate, Produced By Acid Wash",0.929,False
+green_peas,peas green raw,1,2709797,"Green Peas, Raw",0.963,True
+green_peas,peas green raw,2,170419,"Peas, Green, Raw",0.897,False
+green_peas,peas green raw,3,172428,"Peas, Green, Split, Mature Seeds, Raw",0.847,False
+quinoa,quinoa uncooked,1,168874,"Quinoa, Uncooked",0.9,True
+quinoa,quinoa uncooked,2,168917,"Quinoa, Cooked",0.5,False
+quinoa,quinoa uncooked,3,2708401,"Quinoa, Fat Added",0.483,False
+bell_pepper,peppers sweet raw,1,170427,"Peppers, Sweet, Green, Raw",0.872,True
+bell_pepper,peppers sweet raw,2,170108,"Peppers, Sweet, Red, Raw",0.872,False
+bell_pepper,peppers sweet raw,3,169383,"Peppers, Sweet, Yellow, Raw",0.872,False
+soya_granules,soy protein,1,174276,Soy Protein Isolate,0.967,True
+soya_granules,soy protein,2,174302,"Soy Protein Isolate, Potassium Type",0.94,False
+soya_granules,soy protein,3,174301,"Soy Protein Concentrate, Produced By Acid Wash",0.929,False
+cucumber,cucumber raw,1,2709784,"Cucumber, Raw",0.93,True
+cucumber,cucumber raw,2,169225,"Cucumber, Peeled, Raw",0.897,False
+cucumber,cucumber raw,3,168409,"Cucumber, With Peel, Raw",0.897,False
+tomato,tomatoes red raw,1,170457,"Tomatoes, Red, Ripe, Raw, Year Round Average",0.84,True
+tomato,tomatoes red raw,2,2709719,"Tomatoes, Raw",0.663,False
+tomato,tomatoes red raw,3,170456,"Tomatoes, Green, Raw",0.63,False
+moong_sprouts,mung beans sprouted,1,169957,"Mung Beans, Mature Seeds, Sprouted, Raw",0.913,True
+moong_sprouts,mung beans sprouted,2,169138,"Mung Beans, Mature Seeds, Sprouted, Cooked, Stir-Fried",0.871,False
+moong_sprouts,mung beans sprouted,3,168499,"Mung Beans, Mature Seeds, Sprouted, Cooked, Boiled, Drained, With Salt",0.867,False
+olive_oil,oil olive salad cooking,1,171413,"Oil, Olive, Salad Or Cooking",0.83,True
+olive_oil,oil olive salad cooking,2,171024,"Oil, Cottonseed, Salad Or Cooking",0.635,False
+olive_oil,oil olive salad cooking,3,171410,"Oil, Peanut, Salad Or Cooking",0.635,False
+urad,urad beans,1,169222,"Yardlong Bean, Raw",0.513,False
+urad,urad beans,2,2709768,"Bean Sprouts, Raw",0.513,False
+urad,urad beans,3,2709769,"Green Beans, Raw",0.513,False
+rajma,kidney beans raw,1,169213,"Beans, Kidney, Mature Seeds, Sprouted, Raw",0.847,True
+rajma,kidney beans raw,2,173744,"Beans, Kidney, Red, Mature Seeds, Raw",0.847,False
+rajma,kidney beans raw,3,175193,"Beans, Kidney, All Types, Mature Seeds, Raw",0.84,False
+chickpeas_roasted,chickpeas raw,1,173756,"Chickpeas (Garbanzo Beans, Bengal Gram), Mature Seeds, Raw",0.855,True
+chickpeas_roasted,chickpeas raw,2,2709763,"Raw Vegetable, Nfs",0.513,False
+chickpeas_roasted,chickpeas raw,3,2707414,"Chickpeas, Nfs",0.5,False
+soy_milk,soymilk unsweetened,1,175223,"Silk Unsweetened, Soymilk",0.867,True
+soy_milk,soymilk unsweetened,2,175215,"Soymilk (All Flavors), Unsweetened, With Added Calcium, Vitamins A And D",0.825,False
+soy_milk,soymilk unsweetened,3,173768,"Soymilk, Original And Vanilla, Light, Unsweetened, With Added Calcium, Vitamins A And D",0.822,False
+edamame,edamame frozen,1,168410,"Edamame, Frozen, Unprepared",0.867,True
+edamame,edamame frozen,2,168411,"Edamame, Frozen, Prepared",0.567,False
+edamame,edamame frozen,3,2758981,"Edamame, Frozen, Prepared",0.567,False
+soya_nuts,soybeans roasted,1,172441,"Soybeans, Mature Seeds, Dry Roasted",0.84,True
+soya_nuts,soybeans roasted,2,174300,"Soybeans, Mature Seeds, Roasted, No Salt Added",0.829,False
+soya_nuts,soybeans roasted,3,172440,"Soybeans, Mature Seeds, Roasted, Salted",0.76,False
+mustard_oil,oil mustard,1,172337,"Oil, Mustard",0.9,True
+mustard_oil,oil mustard,2,2710085,Mustard,0.55,False
+mustard_oil,oil mustard,3,171031,"Oil, Almond",0.5,False
+cheese_blend,cheese mozzarella,1,170845,"Cheese, Mozzarella, Whole Milk",0.88,True
+cheese_blend,cheese mozzarella,2,172198,"Cheese Substitute, Mozzarella",0.867,False
+cheese_blend,cheese mozzarella,3,169051,"Cheese, Mozzarella, Nonfat",0.867,False
+soy_flour,soy flour,1,174273,"Soy Flour, Full-Fat, Raw",0.97,True
+soy_flour,soy flour,2,174275,"Soy Flour, Defatted",0.967,False
+soy_flour,soy flour,3,172444,"Soy Flour, Low-Fat",0.95,False
+quinoa_rice_mix,quinoa uncooked,1,168874,"Quinoa, Uncooked",0.9,True
+quinoa_rice_mix,quinoa uncooked,2,168917,"Quinoa, Cooked",0.5,False
+quinoa_rice_mix,quinoa uncooked,3,2708401,"Quinoa, Fat Added",0.483,False

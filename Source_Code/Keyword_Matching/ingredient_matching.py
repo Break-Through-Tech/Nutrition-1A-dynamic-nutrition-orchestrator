@@ -12,11 +12,7 @@ FDC_API_URL = "https://api.nal.usda.gov/fdc/v1"
 # 1. CONFIGURATION
 # =========================================================
 
-FOODS_PATH = (
-    Path(__file__).resolve().parent.parent
-    / "cleanedData"
-    / "clean_usda_foods.csv"
-)
+FOODS_PATH = Path(__file__).resolve().parents[2] / "cleanedData" / "clean_usda_foods.csv"
 
 NUTRIENTS = [
     "calories_kcal",
@@ -67,7 +63,8 @@ PREPARED_PRODUCT_TERMS = {
     "deviled", "omelet", "omelette", "pancake", "waffle",
     "cookie", "cake", "pie", "pastry", "muffin",
     "snack", "gravy", "dressing", "spread", "topping",
-    "candy", "dessert", "custard",
+    "candy", "dessert", "custard", "mayonnaise", "sauce", 
+    "babyfood", "baby", "cereal","prepared", "formula",
 }
 
 # Basic unit conversions.
@@ -210,6 +207,27 @@ def tokenize(text, remove_preparation=False):
 
     return result
 
+# =========================================================
+# INGREDIENT ALIASES
+# =========================================================
+
+INGREDIENT_ALIASES = {
+    "evoo": "extra virgin olive oil",
+    "ev olive oil": "extra virgin olive oil",
+    "scallion": "green onion",
+    "scallions": "green onion",
+    "confectioners sugar": "powdered sugar",
+    "icing sugar": "powdered sugar",
+}
+
+
+def normalize_ingredient_query(ingredient_name):
+    """Resolve common alternative ingredient names."""
+
+    normalized = normalize_text(ingredient_name)
+
+    return INGREDIENT_ALIASES.get(normalized, normalized)
+
 
 # =========================================================
 # 3. LOAD USDA FOOD DATA
@@ -251,8 +269,15 @@ def load_foods(path=FOODS_PATH):
 # 4. INGREDIENT MATCHING
 # =========================================================
 
+def get_primary_food_words(description):
+    """Extract the main food identity from a USDA description."""
 
+    primary_section = str(description or "").split(",")[0]
 
+    return tokenize(
+        primary_section,
+        remove_preparation=True,
+    )
 
 def score_candidate(ingredient_words, food_words, description=""):
     """Rank foods by primary identity, requested form, and relevance."""
@@ -260,43 +285,48 @@ def score_candidate(ingredient_words, food_words, description=""):
     if not ingredient_words or not food_words:
         return 0.0
 
-    description = normalize_text(description)
+    original_description = description
     description_words = tokenize(description)
+
     matching_words = ingredient_words & food_words
 
     if not matching_words:
         return 0.0
 
-    # Reward matching all requested ingredient words.
+    # Separate the primary food identity from its descriptors.
+    primary_words = get_primary_food_words(original_description)
+
+    # Require a meaningful match with the primary food identity.
+    primary_matches = ingredient_words & primary_words
+
+    if not primary_matches:
+        return 0.0
+
+    # Calculate how much of the requested ingredient is represented.
     coverage = len(matching_words) / len(ingredient_words)
-    score = 0.45 * coverage
+    primary_coverage = len(primary_matches) / len(ingredient_words)
 
-    # USDA descriptions often put the main food before the first comma.
-    parts = description.split(",")
-    primary_words = tokenize(parts[0]) if parts else set()
+    score = (
+    0.70 * coverage
+    + 0.20 * primary_coverage
+    + 0.10 * (len(matching_words) / len(food_words))
+    )
 
-    if ingredient_words <= primary_words:
-        score += 0.45
-    elif primary_words & ingredient_words:
-        score += 0.20
-    else:
-        # The ingredient appears only in a secondary description.
-        score -= 0.20
-
-    # Penalize unrequested forms such as powder, juice, or extract.
+    # Penalize unrequested forms.
     unwanted_forms = (
         description_words & FORM_QUALIFIERS
     ) - ingredient_words
+
     score -= min(0.20, 0.08 * len(unwanted_forms))
 
-    # Penalize prepared products that contain, rather than represent,
-    # the requested ingredient.
+    # Penalize prepared products.
     unwanted_products = (
         description_words & PREPARED_PRODUCT_TERMS
     ) - ingredient_words
+
     score -= min(0.45, 0.30 * len(unwanted_products))
 
-    # Prefer ordinary raw, whole ingredients when no form was specified.
+    # Prefer ordinary raw or whole ingredients when no form was specified.
     requested_form = ingredient_words & FORM_QUALIFIERS
 
     if not requested_form:
@@ -307,7 +337,6 @@ def score_candidate(ingredient_words, food_words, description=""):
 
     return max(0.0, min(score, 1.0))
 
-
 def rank_food_candidates(ingredient_name, candidates, top_n=10):
     """Rank local-CSV or USDA API food records with the same scoring rules.
 
@@ -316,10 +345,13 @@ def rank_food_candidates(ingredient_name, candidates, top_n=10):
     do not include a complete nutrient profile, so those values are filled in
     after fetching the selected food's detail record.
     """
+    normalized_ingredient = normalize_ingredient_query(ingredient_name)
+
     ingredient_words = tokenize(
-        ingredient_name,
+        normalized_ingredient,
         remove_preparation=True,
     )
+    
     if not ingredient_words or top_n <= 0:
         return []
 
@@ -381,21 +413,64 @@ def find_top_matches(ingredient_name, foods, top_n=10):
         top_n=top_n,
     )
 
+def find_top_matches_hybrid(
+    ingredient_name,
+    foods,
+    top_n=10,
+    keyword_top_k=20,
+    semantic_top_k=20,
+):
+    """Combine keyword and semantic candidates, then rank them."""
 
-def find_best_food(ingredient_name, foods):
-    """Return the best match, or None if the match is too weak."""
+    if foods is None or foods.empty:
+        return []
 
-    matches = find_top_matches(ingredient_name, foods, top_n=1)
+    normalized_ingredient = normalize_ingredient_query(ingredient_name)
+    
+    import sys
 
-    if not matches:
-        return None
+    vector_scripts_dir = (
+        Path(__file__).resolve().parents[1] / "vectorEmbeddingScripts"
+    )
 
-    best = matches[0]
+    if str(vector_scripts_dir) not in sys.path:
+        sys.path.insert(0, str(vector_scripts_dir))
 
-    if best["score"] < MIN_MATCH_SCORE:
-        return None
+    from semantic_search import semantic_search
 
-    return best
+    # 1. Retrieve keyword candidates.
+    keyword_results = rank_food_candidates(
+        ingredient_name,
+        foods.to_dict(orient="records"),
+        top_n=keyword_top_k,
+    )
+
+    # 2. Retrieve semantic candidates.
+    semantic_results = semantic_search(
+        normalized_ingredient, 
+        top_k=semantic_top_k
+    )
+
+    # 3. Combine FDC IDs.
+    candidate_ids = {
+        int(item["fdc_id"]) for item in keyword_results
+    }
+
+    candidate_ids.update(
+        int(item["fdc_id"]) for item in semantic_results
+    )
+
+    # 4. Retrieve full CSV records.
+    combined_candidates = foods[
+        foods["fdc_id"].isin(candidate_ids)
+    ]
+
+    # 5. Apply the existing keyword scoring system.
+    return rank_food_candidates(
+        ingredient_name,
+        combined_candidates.to_dict(orient="records"),
+        top_n=top_n,
+    )
 
 
 def confidence_label(score):

@@ -17,6 +17,12 @@ import csv
 import json
 from pathlib import Path
 
+import sys
+
+SOURCE_CODE_DIR = Path(__file__).resolve().parents[1]
+KEYWORD_MATCHING_DIR = SOURCE_CODE_DIR / "Keyword_Matching"
+sys.path.insert(0, str(KEYWORD_MATCHING_DIR))
+
 import ingredient_matching as im
 from food_db import FoodDB, _load_json
 from ingredient_registry import ENTRY_BY_ID, normalize_line

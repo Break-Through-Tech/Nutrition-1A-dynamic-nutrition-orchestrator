@@ -1,6 +1,6 @@
 """Thin adapter over the local USDA dataset.
 
-- match(): the NLP matcher (ingredient_matching.find_top_matches).
+- match(): the hybrid NLP and semantic matcher (ingredient_matching.find_top_matches_hybrid).
 - profile_for(): nutrients per 100 g for an ingredient, looked up by fdc_id.
 
 Two deliberate choices:
@@ -18,6 +18,12 @@ import json
 from pathlib import Path
 
 import pandas as pd
+import sys
+
+SOURCE_CODE_DIR = Path(__file__).resolve().parents[1]
+KEYWORD_MATCHING_DIR = SOURCE_CODE_DIR / "Keyword_Matching"
+
+sys.path.insert(0, str(KEYWORD_MATCHING_DIR))
 
 import ingredient_matching as im
 
@@ -46,7 +52,7 @@ class FoodDB:
         if self._foods is None:
             self._foods = im.load_foods(self.path)
         out = []
-        for m in im.find_top_matches(query, self._foods, top_n=top_k):
+        for m in im.find_top_matches_hybrid(query, self._foods, top_n=top_k):
             out.append({"fdc_id": int(m["fdc_id"]), "description": m["description"],
                         "score": round(float(m["score"]), 3),
                         "confidence": im.confidence_label(m["score"])})
