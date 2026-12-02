@@ -25,6 +25,8 @@ An AI-powered nutrition workflow that transforms recipes and ingredient quantiti
 
 ## Project Overview
 
+[Final Presentation Living Document](https://docs.google.com/presentation/d/1T9P3AxQp2Mfueoi15QNWOwwq8pwHV_OU7HrWqq9pXTY/edit?usp=sharing)
+
 The Dynamic Nutrition Orchestrator is a Break Through Tech AI Studio Challenge project focused on generating personalized meal plans based on users' dietary restrictions and macronutrient targets.
 
 Planning meals that satisfy specific dietary needs while meeting daily protein, carbohydrate, fat, and calorie goals can be challenging and time-consuming. Our project addresses this challenge by coordinating recipe selection, ingredient identification, and nutritional calculations to create meal plans tailored to individual requirements.
