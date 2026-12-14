@@ -6,8 +6,8 @@ An AI-powered nutrition workflow that transforms recipes and ingredient quantiti
 
 | Name | GitHub Handle | Contributions |
 |---|---|---|
-| Prisha Goyal | [@PGoyal224](https://github.com/PGoyal224) | Data exploration, preprocessing, ingredient matching, SQL database development, vector database integration |
-| Asha Thomas | [@asha828](https://github.com/asha828) | Data exploration, preprocessing, ingredient seed database development |
+| Prisha Goyal | [@PGoyal224](https://github.com/PGoyal224) | Data exploration, preprocessing, ingredient matching, SQL database development, vector database integration, semantic matching, hybrid matching |
+| Asha Thomas | [@asha828](https://github.com/asha828) | Data exploration, preprocessing, ingredient seed database development, orchestrator agent development, Streamlit application development |
 | Trang Hoang | [@tokkirin](https://github.com/tokkirin) | Data exploration, preprocessing, orchestrator agent development |
 | Chandana Robba | [@CSRobba](https://github.com/CSRobba) | Data exploration, macro calculator development and tuning |
 
